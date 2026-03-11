@@ -2,7 +2,8 @@
 
 # Hi 👋 I'm Camila Serantoni
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=F75C7E&center=true&width=500&lines=Frontend+Developer;React+%7C+Next.js+%7C+TypeScript;Building+modern+web+experiences)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=F75C7E&center=true&width=650&lines=Frontend+Developer;React+%7C+Next.js+%7C+TypeScript;Building+modern+web+experiences)](https://git.io/typing-svg)
+
 
 💻 Frontend Developer  
 🌸 Passionate about building modern and user-friendly web applications  
