@@ -1,99 +1,114 @@
-### Hey there 👋
 <div align="center">
 
-  # Hi!, I'm Cami 🌸
+# Hi 👋 I'm Camila Serantoni
 
-  [![Typing SVG](https://readme-typing-svg.demolab.com?font=VT323&size=30&pause=1000&color=FA58AC&center=true&width=435&lines=Front-End+Web+Developer;%20+3%20years%20of%20coding%20experience;Always%20learning%20new%20things)](https://git.io/typing-svg)
- 
-  ![](https://visitor-badge.laobi.icu/badge?page_id=CamiSerantoni.CamiSerantoni)
-  <img src="https://komarev.com/ghpvc/?username=CamiSerantoni&label=Profile%20views&color=0e75b6&style=flat" alt="CamiSerantoni" />
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=F75C7E&center=true&width=500&lines=Frontend+Developer;React+%7C+Next.js+%7C+TypeScript;Building+modern+web+experiences)](https://git.io/typing-svg)
 
-
+💻 Frontend Developer  
+🌸 Passionate about building modern and user-friendly web applications  
 
 </div>
 
+---
 
-<h2 align="center"> Who am I👩‍💻?</h2>
-<p align="right">
-  <samp>
-  Hi, I’m Camila Serantoni, a front-end developer passionate about crafting digital experiences that not only work, but genuinely connect with people.
-  </samp><p align="right">
-  <samp>
-   Since I started writing my first lines of code, I discovered that web development isn’t just about building interfaces — it’s about building experiences.
-Today, with over 3 years of experience as a Front-End Developer, I’m still passionate about transforming complex ideas into clear, accessible, and efficient digital products.
+## 👩‍💻 About Me
 
-  </samp>
-</p>
+I'm a Frontend Developer passionate about creating digital experiences that combine **clean design, usability and performance**.
 
-</p>
+I enjoy transforming complex ideas into intuitive interfaces and continuously improving my skills with modern frontend technologies.
 
-<div align="center">
-  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/7d484dc9-68a9-4ee6-a767-aea59035c12d" width="400" alt="Animated GitHub GIF">
-</div>
+Currently focused on building applications with **React, Next.js and TypeScript**.
 
+<div align="center"> <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/7d484dc9-68a9-4ee6-a767-aea59035c12d" width="400" alt="Animated GitHub GIF"> </div>
 
+# 🚀 Featured Projects
 
+### 📊 Dashboard Application
+Modern dashboard built with **Next.js, TypeScript and Redux Toolkit** focused on scalable frontend architecture.
 
+🔗 https://github.com/CamiSerantoni/dashboardNext
 
+---
 
-<hr>
+### 🔎 Seeker
+Search interface that consumes external APIs and displays dynamic results with a clean UI.
 
-## 🧰 Languages and Tools:
+🔗 https://github.com/CamiSerantoni/seeker
+
+---
+
+### 🎮 Amiibo Explorer
+React application that explores the **Amiibo API** and displays Nintendo characters in an interactive interface.
+
+🔗 https://github.com/CamiSerantoni/amiibos
+
+---
+
+# 🧰 Tech Stack
+
+## Frontend
+
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 
-![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
-![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) 
-![Svelte](https://img.shields.io/badge/svelte-%23f1413d.svg?style=for-the-badge&logo=svelte&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
+---
 
-![Storybook](https://img.shields.io/badge/-Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
+## UI
+
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Ant-Design](https://img.shields.io/badge/-AntDesign-%230170FE?style=for-the-badge&logo=ant-design&logoColor=white)
-![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Ant Design](https://img.shields.io/badge/-AntDesign-%230170FE?style=for-the-badge&logo=ant-design&logoColor=white)
 
-![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+---
 
-![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
+## Tools
+
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
- ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
+![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
 
-## 🔥 My GitHub stats:
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=CamiSerantoni&theme=radical&show_icons=true&locale=en&layout=compact" alt="CamiSerantoni" /></p>
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=CamiSerantoni&theme=radical&show_icons=true&locale=en" alt="CamiSerantoni" /></p>
+---
 
+# 📈 GitHub Stats
 
+<div align="center">
 
-## ✍️ Quote
-💡 Imperfect but improving!. ✨
+<img src="https://github-readme-stats.vercel.app/api?username=CamiSerantoni&show_icons=true&theme=radical" height="170"/>
 
-<h2  align="center">📫 Reach me on</h2>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CamiSerantoni&layout=compact&theme=radical" height="170"/>
+
+</div>
+
+---
+
+# 🌱 Currently Improving
+
+- Advanced React patterns  
+- Frontend architecture  
+- UI performance  
+- TypeScript best practices  
+
+---
+
+# 📫 Connect With Me
+
 <p align="center">
-If you're interested in collaborating on a project or just want to say hello, feel free to reach out to me via</p>
+<a href="https://www.linkedin.com/in/camilaserantonirojas/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-
- 
- <p align="center">
-  <a href="https://www.linkedin.com/in/camilaserantonirojas/"><img align="center" alt="Camila Serantoni" | Linkedin" width="24px" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Linkedin.svg" /> </a>  <a href="mailto:camila.serantonir@gmail.com"><img align="center" alt="Camila Serantoni"| Gmail" width="26px"src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Gmail.svg" /></a>
+<a href="mailto:camila.serantonir@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 </p>
 
+---
 
-<hr>
-<h2  align="center">💻 Check Out My Repos ⬇️ </h2>
-  
+<div align="center">
 
+✨ *Imperfect but improving every day.*
+
+</div>
