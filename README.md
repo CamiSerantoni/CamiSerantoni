@@ -4,7 +4,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=F75C7E&center=true&width=650&lines=Frontend+Developer;React+%7C+Next.js+%7C+TypeScript;Building+modern+web+applications)](https://git.io/typing-svg)
 
-💻 Frontend Developer  
+💻 **Frontend Developer**  
 ⚡ Focused on building modern, scalable and user-friendly web applications
 
 </div>
@@ -19,27 +19,50 @@ I enjoy transforming complex ideas into intuitive interfaces and continuously im
 
 ---
 
-## 🚀 Featured Projects
+# 🚀 Featured Projects
 
 ### 🔎 Seeker
-Search interface that consumes external APIs and displays dynamic results with a clean UI.
+Search interface that consumes external APIs and displays dynamic results with a clean and responsive UI.
 
-🌐 Live Demo  
+<p align="center">
+<img src="https://github.com/user-attachments/assets/6475cbfe-a55f-40a7-a885-cecae70b81ec" width="600"/>
+</p>
+
+🌐 **Live Demo**  
 https://seeker-img.netlify.app/
 
-🔗 Repository  
+🔗 **Repository**  
 https://github.com/CamiSerantoni/seeker
 
 ---
 
 ### 🎮 Amiibo Explorer
-React application that explores the **Amiibo API** and displays Nintendo characters.
+React application that explores the **Amiibo API** and displays Nintendo characters in an interactive interface.
 
-🌐 Live Demo  
+<p align="center">
+<img src="https://github.com/user-attachments/assets/c077aae2-54de-47f1-920a-c3fd14fb8d65" width="600"/>
+</p>
+
+🌐 **Live Demo**  
 https://amiibos-store-nine.vercel.app/
 
-🔗 Repository  
+🔗 **Repository**  
 https://github.com/CamiSerantoni/amiibos-store
+
+---
+
+### 📊 Dashboard Application *(coming soon)*
+Modern dashboard built with **Next.js, TypeScript and Redux Toolkit**, focused on scalable frontend architecture.
+
+<p align="center">
+<img src="PROJECT_SCREENSHOT_URL" width="900"/>
+</p>
+
+🌐 **Live Demo**  
+DEMO_LINK
+
+🔗 **Repository**  
+https://github.com/CamiSerantoni/dashboardNext
 
 ---
 
