@@ -54,9 +54,6 @@ https://github.com/CamiSerantoni/amiibos-store
 ### 📊 Dashboard Application *(coming soon)*
 Modern dashboard built with **Next.js, TypeScript and Redux Toolkit**, focused on scalable frontend architecture.
 
-<p align="center">
-<img src="PROJECT_SCREENSHOT_URL" width="900"/>
-</p>
 
 🌐 **Live Demo**  
 DEMO_LINK
