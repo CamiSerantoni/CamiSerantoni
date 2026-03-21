@@ -64,8 +64,6 @@ DEMO_LINK
 🔗 **Repository**  
 https://github.com/CamiSerantoni/dashboardNext
 
----
-
 ## 🧰 Tech Stack
 
 **Frontend**
