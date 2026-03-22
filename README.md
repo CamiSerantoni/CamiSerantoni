@@ -5,27 +5,40 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=F75C7E&center=true&width=650&lines=Frontend+Developer;React+%7C+Next.js+%7C+TypeScript;Building+modern+web+applications)](https://git.io/typing-svg)
 
 💻 **Frontend Developer**  
-⚡ Focused on building modern, scalable and user-friendly web applications
+⚡ Building modern, scalable and user-friendly web applications
 
 </div>
 
----
-
 ## 👩‍💻 About Me
 
-Frontend Developer specialized in **React, Next.js and TypeScript**, passionate about building digital products that combine **clean design, usability and performance**.
+Frontend Developer specialized in **React, Next.js and TypeScript**, focused on building digital products that combine **clean design, usability and performance**.
 
 I enjoy transforming complex ideas into intuitive interfaces and continuously improving my skills in **frontend architecture, component design and performance optimization**.
+
+Currently focused on building modern web applications using **React, Next.js and TypeScript**.
+
+---
+
+## 🧠 Core Skills
+
+- React
+- Next.js
+- TypeScript
+- API Integration
+- Frontend Architecture
+- UI Development
+- Responsive Design
 
 ---
 
 # 🚀 Featured Projects
 
 ### 🔎 Seeker
+
 Search interface that consumes external APIs and displays dynamic results with a clean and responsive UI.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/6475cbfe-a55f-40a7-a885-cecae70b81ec" width="600"/>
+<img src="https://github.com/user-attachments/assets/6475cbfe-a55f-40a7-a885-cecae70b81ec" width="650"/>
 </p>
 
 🌐 **Live Demo**  
@@ -37,10 +50,11 @@ https://github.com/CamiSerantoni/seeker
 ---
 
 ### 🎮 Amiibo Explorer
+
 React application that explores the **Amiibo API** and displays Nintendo characters in an interactive interface.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/c077aae2-54de-47f1-920a-c3fd14fb8d65" width="600"/>
+<img src="https://github.com/user-attachments/assets/c077aae2-54de-47f1-920a-c3fd14fb8d65" width="650"/>
 </p>
 
 🌐 **Live Demo**  
@@ -51,15 +65,14 @@ https://github.com/CamiSerantoni/amiibos-store
 
 ---
 
-### 📊 Dashboard Application *(coming soon)*
+### 📊 Dashboard Application *(in progress)*
+
 Modern dashboard built with **Next.js, TypeScript and Redux Toolkit**, focused on scalable frontend architecture.
 
-
-🌐 **Live Demo**  
-DEMO_LINK
-
-🔗 **Repository**  
+🔗 Repository  
 https://github.com/CamiSerantoni/dashboardNext
+
+---
 
 ## 🧰 Tech Stack
 
@@ -96,7 +109,7 @@ https://github.com/CamiSerantoni/dashboardNext
 
 ---
 
-## 📫 Connect With Me
+## 📫 Connect
 
 <p align="center">
 
