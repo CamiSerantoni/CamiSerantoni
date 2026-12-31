@@ -21,10 +21,10 @@ Frontend Developer specializing in **React, Next.js, and TypeScript**, focused o
 
 ## 🚀 Featured Projects
 
-**💳 [Transaction History](https://github.com/CamiSerantoni/historial-transacciones)** · [Live Demo](https://historial-transacciones-camila.vercel.app/)  
+**💳 [Transaction History](https://github.com/CamiSerantoni/historial-transacciones)** · [Live Demo](https://historial-transacciones.vercel.app/)  
 TypeScript application to visualize, manage, and track financial transactions with a clean and responsive interface.
 
-**🔎 [Seeker](https://github.com/CamiSerantoni/seeker)** · [Live Demo](https://seeker-api.vercel.app/)  
+**🔎 [Seeker](https://github.com/CamiSerantoni/seeker)** · [Live Demo](https://seeker.vercel.app/)  
 Dynamic search interface consuming external APIs with a clean and responsive UI.
 
 **🎮 [Amiibo Explorer](https://github.com/CamiSerantoni/amiibos-store)** · [Live Demo](https://amiibos-store.vercel.app/)  
