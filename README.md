@@ -2,109 +2,55 @@
 
 # Hi 👋 I'm Camila Serantoni
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=F75C7E&center=true&width=650&lines=Frontend+Developer;React+%7C+Next.js+%7C+TypeScript;Building+modern+web+applications)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=C4B5FD&center=true&vCenter=true&width=435&lines=Frontend+Developer;React+%7C+Next.js+%7C+TypeScript;Building+scalable+web+apps)](https://git.io/typing-svg)
 
-💻 **Frontend Developer**  
-⚡ Building modern, scalable and user-friendly web applications
+💻 **Frontend Developer** · Building scalable, clean, and user-friendly web applications.
 
 </div>
 
+---
+
 ## 👩‍💻 About Me
 
-Frontend Developer specialized in **React, Next.js and TypeScript**, focused on building digital products that combine **clean design, usability and performance**.
+Frontend Developer specializing in **React, Next.js, and TypeScript**, focused on **component architecture, API integration, and responsive UI**.
 
-I enjoy transforming complex ideas into intuitive interfaces and continuously improving my skills in **frontend architecture, component design and performance optimization**.
-
-Currently focused on building modern web applications using **React, Next.js and TypeScript**.
-
----
-
-## 🧠 Core Skills
-
-- React
-- Next.js
-- TypeScript
-- API Integration
-- Frontend Architecture
-- UI Development
-- Responsive Design
+- 🌱 Currently sharpening my skills in **frontend architecture and testing**.
+- 💼 Open to **Frontend / Fullstack** opportunities and collaborative projects.
 
 ---
 
-# 🚀 Featured Projects
+## 🚀 Featured Projects
 
-### 🔎 Seeker
+- **💳 [Transaction History](https://github.com/CamiSerantoni/historial-transacciones)** · [Live Demo](https://historial-transacciones.vercel.app/)  
+  TypeScript application to visualize, manage, and track financial transactions with a clean and responsive interface.
 
-Search interface that consumes external APIs and displays dynamic results with a clean and responsive UI.
+- **🔎 [Seeker](https://github.com/CamiSerantoni/seeker)** · [Live Demo](https://seeker-img.netlify.app/)  
+  Dynamic search interface consuming external APIs with a clean and responsive UI.
 
-<p align="center">
-<img src="https://github.com/user-attachments/assets/6475cbfe-a55f-40a7-a885-cecae70b81ec" width="650"/>
-</p>
-
-🌐 **Live Demo**  
-https://seeker-img.netlify.app/
-
-🔗 **Repository**  
-https://github.com/CamiSerantoni/seeker
-
----
-
-### 🎮 Amiibo Explorer
-
-React application that explores the **Amiibo API** and displays Nintendo characters in an interactive interface.
-
-<p align="center">
-<img src="https://github.com/user-attachments/assets/c077aae2-54de-47f1-920a-c3fd14fb8d65" width="650"/>
-</p>
-
-🌐 **Live Demo**  
-https://amiibos-store-nine.vercel.app/
-
-🔗 **Repository**  
-https://github.com/CamiSerantoni/amiibos-store
-
----
-
-### 📊 Dashboard Application *(in progress)*
-
-Modern dashboard built with **Next.js, TypeScript and Redux Toolkit**, focused on scalable frontend architecture.
-
-🔗 Repository  
-https://github.com/CamiSerantoni/dashboardNext
+- **🎮 [Amiibo Explorer](https://github.com/CamiSerantoni/amiibos-store)** · [Live Demo](https://amiibos-store-nine.vercel.app/)  
+  Interactive React application exploring the **Amiibo API** to display Nintendo characters.
 
 ---
 
 ## 🧰 Tech Stack
 
-**Frontend**
-
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
-
-**UI**
-
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Ant Design](https://img.shields.io/badge/-AntDesign-%230170FE?style=for-the-badge&logo=ant-design&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Ant Design](https://img.shields.io/badge/Ant%20Design-0170FE?style=for-the-badge&logo=antdesign&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![NPM](https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white)
 
 ---
 
 ## 📊 GitHub Stats
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=CamiSerantoni&show_icons=true&theme=radical" height="165"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CamiSerantoni&layout=compact&theme=radical" height="165"/>
-
+  <img src="https://streak-stats.demolab.com?user=CamiSerantoni&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
 </div>
 
 ---
@@ -112,13 +58,14 @@ https://github.com/CamiSerantoni/dashboardNext
 ## 📫 Connect
 
 <p align="center">
+  I'm always open to discussing new projects, frontend opportunities, or collaborating on interesting ideas. Feel free to reach out!
+</p>
 
-<a href="https://www.linkedin.com/in/camilaserantonirojas/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/camila-serantoni/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:camila.serantonir@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+</p>
 
-<a href="mailto:camila.serantonir@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
+<p align="center">
+  <sub>Or email me directly at <b>camila.serantonir@gmail.com</b></sub>
 </p>
