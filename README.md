@@ -15,20 +15,22 @@
 Frontend Developer specializing in **React, Next.js, and TypeScript**, focused on **component architecture, API integration, and responsive UI**.
 
 - 🌱 Currently sharpening my skills in **frontend architecture and testing**.
-- 💼 Open to **Frontend / Fullstack** opportunities and collaborative projects.
+- 💼 Based in **Auckland, New Zealand** (open work rights) · Open to **Frontend / Fullstack** roles (NZ & Remote).
 
 ---
 
 ## 🚀 Featured Projects
 
-**💳 [Transaction History](https://github.com/CamiSerantoni/historial-transacciones)** · [Live Demo](https://historial-transacciones.vercel.app/)  
+**💳 [Transaction History](https://github.com/CamiSerantoni/historial-transacciones)** · [Live Demo](https://historial-transacciones-camila.vercel.app/)  
 TypeScript application to visualize, manage, and track financial transactions with a clean and responsive interface.
 
-**🔎 [Seeker](https://github.com/CamiSerantoni/seeker)** · [Live Demo](https://seeker-img.netlify.app/)  
+**🔎 [Seeker](https://github.com/CamiSerantoni/seeker)** · [Live Demo](https://seeker-api.vercel.app/)  
 Dynamic search interface consuming external APIs with a clean and responsive UI.
 
-**🎮 [Amiibo Explorer](https://github.com/CamiSerantoni/amiibos-store)** · [Live Demo](https://amiibos-store-nine.vercel.app/)  
+**🎮 [Amiibo Explorer](https://github.com/CamiSerantoni/amiibos-store)** · [Live Demo](https://amiibos-store.vercel.app/)  
 Interactive React application exploring the **Amiibo API** to display Nintendo characters.
+
+---
 
 ## 🧰 Tech Stack
 
@@ -56,11 +58,11 @@ Interactive React application exploring the **Amiibo API** to display Nintendo c
 ## 📫 Connect
 
 <p align="center">
-  I'm always open to discussing new projects, frontend opportunities, or collaborating on interesting ideas. Feel free to reach out!
+  I'm always open to discussing new projects, frontend opportunities in New Zealand or remote, or collaborating on interesting ideas. Feel free to reach out!
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/camila-serantoni/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/camila-serantoni-frontend/?locale=en"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:camila.serantonir@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </p>
 
